@@ -181,7 +181,7 @@ nav{display:none}
 main{padding-top:20px}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}.lg i::after{width:var(--w)}h1 span{opacity:1;transform:none}}
-</style></head><body>
+</style><style>.mq{overflow:hidden;border-block:1px solid rgba(245,166,35,.25);padding:14px 0;margin:8px 0;white-space:nowrap;font-family:ui-monospace,Menlo,monospace}.mq div{display:inline-block;animation:mqs 22s linear infinite}.mq span{font-size:clamp(34px,9vw,64px);font-weight:800;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.5px #f5a623;margin-right:.5em}.mq i{font-style:normal;color:#f5a623;margin-right:.5em;font-size:clamp(28px,7vw,48px)}@keyframes mqs{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.mq div{animation:none}}</style></head><body>
 <div id="cv" aria-hidden="true"><span>Steven Adel</span></div>
 <div id="pg"></div>
 <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><canvas id="net"></canvas><div id="spot"></div>
@@ -205,7 +205,7 @@ main{padding-top:20px}
 <a class="btn sm" href="Steven_Adel_CV.pdf" download><svg viewBox="0 0 24 24"><path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/></svg>Download CV</a>
 </div>
 </div>
-</header>
+</header><div class="mq" aria-hidden="true"><div><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i></div></div>
 <nav aria-label="Sections"><ul>
 <li><a href="#about">About</a></li><li><a href="#exp">Experience</a></li><li><a href="#focus">Focus</a></li><li><a href="#term">Ask me</a></li><li><a href="#skills">Skills</a></li><li><a href="#edu">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </aside>
@@ -215,7 +215,7 @@ main{padding-top:20px}
 <div class="ab"><div>
 <p class="rv">I am a third-year Computer Science student at Capital University with a programming background in <b>Python, C++, JavaScript and SQL</b>. My primary focus is <b>DevOps and networking</b>: how systems are built, connected, deployed and kept reliable.</p>
 <p class="rv">My earlier roles in sales and customer support strengthened my ability to explain technical topics clearly and to work accurately under pressure. I have also contributed to AI data labeling for self-driving perception models, following strict quality guidelines in collaboration with engineers.</p>
-<p class="rv">I use Git and GitHub for version control on my projects and portfolio, alongside Python, C++ and SQL.</p></div>
+</div>
 <div class="av rv"><span>SA</span><img src="photo.jpg" alt="Steven Adel Adly" onerror="this.remove()"></div></div>
 <div class="hl">
 <div class="rv"><h4>Programming foundation</h4><p>Python, C++, JavaScript and SQL, with data structures and algorithms.</p></div>
@@ -236,7 +236,7 @@ main{padding-top:20px}
 
 <section id="focus"><h3 class="t">Focus areas</h3>
 <div class="fa">
-<div class="rv"><h4>Git &amp; GitHub</h4><p>Version control for my projects and portfolio.</p></div>
+<div class="rv"><h4>AI data labeling</h4><p>Quality-focused annotation work for self-driving perception models.</p></div>
 <div class="rv"><h4>Networking</h4><p>Understanding how devices and services connect and communicate.</p></div>
 <div class="rv"><h4>DevOps</h4><p>Automation, delivery and reliable systems.</p></div>
 </div></section>
@@ -274,7 +274,7 @@ main{padding-top:20px}
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const nm=document.getElementById('nm');
 ['Steven','Adel','Adly'].forEach((w,i)=>{const s=document.createElement('span');s.textContent=w;s.style.animationDelay=(1.15+i*.14)+'s';s.setAttribute('aria-hidden','true');nm.appendChild(s);nm.appendChild(document.createTextNode(' '))});
-const W=['DevOps and automation','computer networking','Git and version control','Python and C++'],ty=document.getElementById('ty');
+const W=['DevOps and automation','computer networking','AI data labeling'],ty=document.getElementById('ty');
 if(rm)ty.textContent=W[0];else{let w=0,c=0,d=0;(function k(){const s=W[w];ty.textContent=s.slice(0,c);if(!d&&c===s.length){d=1;return setTimeout(k,1700)}if(d&&!c){d=0;w=(w+1)%W.length}c+=d?-1:1;setTimeout(k,d?26:58)})()}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rv,.t').forEach(e=>io.observe(e));
@@ -296,7 +296,7 @@ whoami:()=>['Steven Adel Adly','Computer Science student at Capital University, 
 skills:()=>['Technical:   Python, C++, JavaScript, HTML & CSS, SQL & databases,','             Data structures & algorithms, Git & GitHub, Troubleshooting','Professional: Problem solving, Clear communication, Teamwork,','             Time management, Fast learner, Working under pressure'],
 experience:()=>['Feb 2026 - Oct 2026  Sales & Customer Service Rep, Orange Egypt','Sep 2025 - Jan 2026  AI Data Labeling Agent, Mirco Engineering','Aug 2024 - Sep 2025  Telesales Closer, Smart Cubes','May 2023 - Aug 2023  Customer Support Agent, Heart Attack','May 2022 - Aug 2022  Sales Associate, Eyewear Store'],
 education:()=>['B.Sc. Computer Science, 2024 - 2028 (expected)','Faculty of Computers and Artificial Intelligence, Capital University (formerly Helwan University)'],
-focus:()=>['Git & GitHub','Networking','DevOps'],
+focus:()=>['Networking','DevOps','AI'],
 languages:()=>['Arabic   native','English  B1+','Italian  A1'],
 contact:()=>['Email     stevvvenadel21@gmail.com','Phone     01227216637','LinkedIn  linkedin.com/in/steven-adel-46571b350','GitHub    github.com/stevenadel21']};
 const MAP=[[/^(hi|hello|hey|salam)/,()=>['Hello. Ask me about my skills, experience or education, or type help.']],[/\bcv\b|resume/,()=>['Please use the Download CV button on this page.']],[/skill|python|c\+\+|sql|git|javascript|code|program/,'skills'],[/experience|work|job|career|orange|sales/,'experience'],[/educat|study|universit|helwan|degree|college/,'education'],[/focus|learn|devops|network/,'focus'],[/language|english|arabic|italian|speak/,'languages'],[/contact|email|mail|phone|call|whatsapp|linkedin|github|reach|hire/,'contact'],[/who|about|name|steven/,'whoami']];
