@@ -23,11 +23,11 @@ a{color:inherit;text-decoration:none}
 .o3{width:300px;height:300px;background:#141a33;left:30%;bottom:-120px}
 .bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 6vw;background:rgba(11,18,32,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar b{color:var(--ink);font-weight:700}
-.bar a{padding:8px 18px;border-radius:99px;background:var(--ac);color:#04201c;font-weight:700;font-size:.92rem}
+.bar a{padding:8px 18px;border-radius:99px;background:var(--ac);color:#04201c;font-weight:700;font-size:1.02rem}
 .wrap{position:relative;z-index:1;max-width:1440px;margin:0 auto;padding:0 6vw;display:flex;gap:6vw}
 aside{width:44%;max-width:580px;height:100vh;position:sticky;top:0;display:flex;flex-direction:column;justify-content:space-between;padding:90px 0 46px}
 main{flex:1;padding:90px 0 40px;min-width:0}
-.st{display:inline-flex;align-items:center;gap:10px;font-size:.93rem;color:var(--ac);margin-bottom:18px}
+.st{display:inline-flex;align-items:center;gap:10px;font-size:1.03rem;color:var(--ac);margin-bottom:18px}
 .st i{width:7px;height:7px;border-radius:50%;background:var(--ac);animation:p 2.6s infinite}
 @keyframes p{0%{box-shadow:0 0 0 0 rgba(94,234,212,.4)}70%{box-shadow:0 0 0 10px transparent}100%{box-shadow:0 0 0 0 transparent}}
 h1{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(2.2rem,4.6vw,4rem);line-height:1.08;color:var(--ink);margin:0 0 14px;letter-spacing:-.01em}
@@ -46,22 +46,22 @@ h1 span{display:inline-block;opacity:0;transform:translateY(.35em);animation:u .
 .btn.main{background:var(--ac);color:#04201c;border-color:var(--ac)}
 .btn.main svg{stroke:#04201c}
 .r2{display:flex;flex-wrap:wrap;gap:12px}
-.btn.sm{padding:10px 16px;font-size:.9rem}
+.btn.sm{padding:10px 16px;font-size:1.00rem}
 nav ul{list-style:none;margin:0;padding:0}
-nav a{display:flex;align-items:center;gap:14px;padding:5px 0;color:var(--dim);font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+nav a{display:flex;align-items:center;gap:14px;padding:5px 0;color:var(--dim);font-size:0.95rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 nav a::before{content:"";width:28px;height:1px;background:var(--dim);transition:width .3s,background .3s}
 nav a.on{color:var(--ink)}nav a.on::before{width:68px;background:var(--ink)}
 nav a:hover::before{width:68px}
 nav li{opacity:0;transform:translateX(-16px);animation:u .7s cubic-bezier(.2,.9,.2,1) forwards}
 nav li:nth-child(1){animation-delay:2.1s}nav li:nth-child(2){animation-delay:2.2s}nav li:nth-child(3){animation-delay:2.3s}nav li:nth-child(4){animation-delay:2.4s}nav li:nth-child(5){animation-delay:2.5s}nav li:nth-child(6){animation-delay:2.6s}nav li:nth-child(7){animation-delay:2.7s}nav li:nth-child(8){animation-delay:2.8s}
-.scrolldown{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;opacity:0;animation:u .8s 2.9s forwards}
+.scrolldown{display:flex;align-items:center;gap:10px;color:var(--dim);font-size:0.90rem;letter-spacing:.18em;text-transform:uppercase;opacity:0;animation:u .8s 2.9s forwards}
 .scrolldown svg{width:16px;height:16px;stroke:var(--ac);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:ch 2.4s ease-in-out infinite}
 @keyframes ch{0%,100%{transform:translateY(0);opacity:.6}50%{transform:translateY(6px);opacity:1}}
 section{margin-bottom:96px;scroll-margin-top:20px}
 h3.t{font-family:'Unbounded',sans-serif;font-weight:700;font-size:clamp(1.4rem,2.4vw,2rem);color:var(--ink);margin:0 0 34px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:14px}
-h3.t .snum{font-size:.85rem;color:var(--ac);letter-spacing:.12em}
+h3.t .snum{font-size:0.95rem;color:var(--ac);letter-spacing:.12em}
 h3.t{position:relative;margin-top:34px}
-h3.t::before{content:attr(data-eyebrow);position:absolute;top:-24px;left:0;font-family:'Inter Tight',sans-serif;font-size:.85rem;font-weight:400;color:var(--dim);letter-spacing:.02em}
+h3.t::before{content:attr(data-eyebrow);position:absolute;top:-24px;left:0;font-family:'Inter Tight',sans-serif;font-size:0.95rem;font-weight:400;color:var(--dim);letter-spacing:.02em}
 section p{margin:0 0 16px;max-width:62ch}
 section p b{color:var(--ink);font-weight:600}
 .lede{font-size:clamp(1.15rem,2vw,1.45rem);color:var(--ink);font-weight:500;line-height:1.55;max-width:30ch;margin-bottom:24px}
@@ -71,9 +71,9 @@ section p b{color:var(--ink);font-weight:600}
 .row:last-child{border-bottom:1px solid var(--line)}
 .row::after{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--x,50%) var(--y,50%),rgba(94,234,212,.05),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
 .row:hover::after{opacity:1}
-.row time{color:var(--dim);font-size:.9rem;padding-top:4px;white-space:nowrap}
+.row time{color:var(--dim);font-size:1.00rem;padding-top:4px;white-space:nowrap}
 .row h4{margin:0 0 4px;color:var(--ink);font-size:1.18rem;font-weight:700}
-.co{color:var(--ac);font-size:.93rem;font-weight:600;margin-bottom:10px}
+.co{color:var(--ac);font-size:1.03rem;font-weight:600;margin-bottom:10px}
 .row ul{margin:0;padding-left:18px}
 .row li{margin-bottom:5px}
 /* projects */
@@ -89,9 +89,9 @@ section p b{color:var(--ink);font-weight:600}
 .fa>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:border-color .25s,transform .25s}
 .fa>div:hover{border-color:var(--ac);transform:translateY(-3px)}
 .fa h4{margin:0 0 6px;color:var(--ink);font-size:1.1rem}
-.fa em{display:inline-block;font-style:normal;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);border:1px solid rgba(94,234,212,.35);border-radius:99px;padding:3px 12px;margin-bottom:12px}
+.fa em{display:inline-block;font-style:normal;font-size:0.86rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);border:1px solid rgba(94,234,212,.35);border-radius:99px;padding:3px 12px;margin-bottom:12px}
 .fa p{margin:0;font-size:.95rem}
-.tech-label{color:var(--dim);font-size:.88rem;margin-bottom:10px}
+.tech-label{color:var(--dim);font-size:0.98rem;margin-bottom:10px}
 /* how-i-work cards (adapted from reference features section) */
 .hiw{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .hiw>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
@@ -103,24 +103,24 @@ section p b{color:var(--ink);font-weight:600}
 .tb{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);background:#0d1424}
 .tb i{width:11px;height:11px;border-radius:50%;background:#22304d}
 .tb i:first-child{background:#f87171}.tb i:nth-child(2){background:#fbbf24}.tb i:nth-child(3){background:#34d399}
-.tb span{margin-left:10px;color:var(--dim);font-size:.85rem;font-family:ui-monospace,Menlo,monospace}
-.out{height:280px;overflow-y:auto;padding:16px;font-family:ui-monospace,Menlo,monospace;font-size:.9rem;line-height:1.6;color:#c8d3e8;white-space:pre-wrap}
+.tb span{margin-left:10px;color:var(--dim);font-size:0.95rem;font-family:ui-monospace,Menlo,monospace}
+.out{height:280px;overflow-y:auto;padding:16px;font-family:ui-monospace,Menlo,monospace;font-size:1.00rem;line-height:1.6;color:#c8d3e8;white-space:pre-wrap}
 .out .c{color:var(--ac)}
 .tin{display:flex;align-items:center;gap:10px;padding:12px 16px;border-top:1px solid var(--line)}
 .tin span{color:var(--ac);font-family:ui-monospace,Menlo,monospace}
-.tin input{flex:1;background:none;border:none;outline:none;color:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:.93rem}
+.tin input{flex:1;background:none;border:none;outline:none;color:var(--ink);font-family:ui-monospace,Menlo,monospace;font-size:1.03rem}
 .tq{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.tq button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:99px;padding:8px 18px;font-family:ui-monospace,Menlo,monospace;font-size:.86rem;cursor:pointer;transition:border-color .25s,color .25s}
+.tq button{background:var(--card);border:1px solid var(--line);color:var(--txt);border-radius:99px;padding:8px 18px;font-family:ui-monospace,Menlo,monospace;font-size:0.96rem;cursor:pointer;transition:border-color .25s,color .25s}
 .tq button:hover{border-color:var(--ac);color:var(--ac)}
 /* skills */
 .sk{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .sk h4{margin:0 0 14px;color:var(--ink);font-size:1.05rem}
 .ch{display:flex;flex-wrap:wrap;gap:10px}
-.ch span{border:1px solid var(--line);border-radius:99px;padding:7px 15px;font-size:.9rem;color:var(--ink);background:rgba(17,27,46,.6);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;transition-delay:calc(var(--i,0)*40ms)}
+.ch span{border:1px solid var(--line);border-radius:99px;padding:7px 15px;font-size:1.00rem;color:var(--ink);background:rgba(17,27,46,.6);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;transition-delay:calc(var(--i,0)*40ms)}
 .rv.in .ch span{opacity:1;transform:none}
 #lgb{grid-column:1/-1}
 .lg{display:flex;flex-direction:column;gap:14px;max-width:520px}
-.lg>div{display:grid;grid-template-columns:90px 1fr 60px;align-items:center;gap:14px;font-size:.93rem}
+.lg>div{display:grid;grid-template-columns:90px 1fr 60px;align-items:center;gap:14px;font-size:1.03rem}
 .lg>div span:first-child{color:var(--ink);font-weight:600}
 .lg i{height:5px;border-radius:99px;background:var(--line);position:relative;overflow:hidden}
 .lg i::after{content:"";position:absolute;inset:0;width:0;background:var(--ac);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.9,.2,1)}
@@ -128,15 +128,15 @@ section p b{color:var(--ink);font-weight:600}
 .lg>div span:last-child{color:var(--dim);text-align:right}
 /* education + contact */
 .edu{border-left:2px solid var(--ac);padding:6px 0 6px 26px}
-.edu time{color:var(--dim);font-size:.9rem}
+.edu time{color:var(--dim);font-size:1.00rem}
 .edu h4{margin:6px 0 4px;color:var(--ink);font-size:1.28rem}
 .edu p{margin:0}
 .big{display:inline-block;font-family:'Unbounded',sans-serif;font-weight:600;font-size:clamp(1.05rem,2.6vw,1.9rem);color:var(--ink);border-bottom:2px solid var(--ac);padding-bottom:6px;margin-top:10px;transition:color .25s;word-break:break-all}
 .big:hover{color:var(--ac)}
-footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem}
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:0.98rem}
 /* marquee (slow + dim) */
 .tick{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;position:relative;z-index:1;background:rgba(11,18,32,.55);margin-bottom:96px}
-#tk{display:flex;gap:48px;white-space:nowrap;font-family:'Unbounded',sans-serif;font-size:.82rem;color:var(--dim);letter-spacing:.14em;text-transform:uppercase;animation:mq 60s linear infinite;width:max-content;opacity:.75}
+#tk{display:flex;gap:48px;white-space:nowrap;font-family:'Unbounded',sans-serif;font-size:0.92rem;color:var(--dim);letter-spacing:.14em;text-transform:uppercase;animation:mq 60s linear infinite;width:max-content;opacity:.75}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* reveal */
 .rv{opacity:0;transform:translateY(20px);transition:opacity .65s cubic-bezier(.2,.9,.2,1),transform .65s cubic-bezier(.2,.9,.2,1)}
@@ -186,9 +186,9 @@ main{padding-top:20px}
 <main>
 <section id="about"><h3 class="t sh" data-eyebrow="about me"><span class="snum">01</span>About</h3>
 <p class="lede rv">Building a strong foundation in DevOps, networking and reliable systems.</p>
-<p class="rv">I am a third-year Computer Science student at the Faculty of Computers and Artificial Intelligence, Helwan University, with a programming background in <b>Python, C++, JavaScript and SQL</b>. My main interests are <b>DevOps and networking</b>: how systems are built, connected, deployed and kept reliable.</p>
+<p class="rv">I am a third-year Computer Science student at the Faculty of Computers and Artificial Intelligence, Capital University, with a programming background in <b>Python, C++, JavaScript and SQL</b>. My main focus is <b>DevOps and networking</b>: how systems are built, connected, deployed and kept reliable.</p>
 <p class="rv">Before focusing on engineering, I worked in sales and customer support, where I learned to explain technical topics in plain language and to stay calm in a busy branch. I have also worked on AI data labeling for self-driving perception models, following strict quality guidelines alongside engineers.</p>
-<p class="rv">I am currently developing my Git and version-control skills and strengthening my technical foundation every day.</p>
+<p class="rv">I use Git and GitHub for version control on my projects and portfolio, alongside Python, C++ and SQL.</p>
 </section>
 
 <div class="tick" aria-hidden="true"><div id="tk"><span>DevOps&nbsp;&nbsp;·&nbsp;&nbsp;Networking&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;Python&nbsp;&nbsp;·&nbsp;&nbsp;C++&nbsp;&nbsp;·&nbsp;&nbsp;SQL&nbsp;&nbsp;·&nbsp;&nbsp;</span><span>DevOps&nbsp;&nbsp;·&nbsp;&nbsp;Networking&nbsp;&nbsp;·&nbsp;&nbsp;Git&nbsp;&nbsp;·&nbsp;&nbsp;Python&nbsp;&nbsp;·&nbsp;&nbsp;C++&nbsp;&nbsp;·&nbsp;&nbsp;SQL&nbsp;&nbsp;·&nbsp;&nbsp;</span></div></div>
@@ -227,11 +227,11 @@ main{padding-top:20px}
 </div>
 </div></section>
 
-<section id="focus"><h3 class="t" data-eyebrow="what I am learning"><span class="snum">04</span>Focus areas</h3>
+<section id="focus"><h3 class="t" data-eyebrow="what I focus on"><span class="snum">04</span>Focus areas</h3>
 <div class="fa">
-<div class="rv"><h4>Git &amp; GitHub</h4><em>In progress</em><p>Building version-control skills for collaborative development.</p></div>
-<div class="rv"><h4>Networking</h4><em>Interest</em><p>Understanding how devices and services connect and communicate.</p></div>
-<div class="rv"><h4>DevOps</h4><em>Interest</em><p>Automation, delivery and reliable systems.</p></div>
+<div class="rv"><h4>Git &amp; GitHub</h4><p>Version control for my projects and portfolio.</p></div>
+<div class="rv"><h4>Networking</h4><p>Understanding how devices and services connect and communicate.</p></div>
+<div class="rv"><h4>DevOps</h4><p>Automation, delivery and reliable systems.</p></div>
 </div></section>
 
 <section id="how"><h3 class="t" data-eyebrow="how I work"><span class="snum">05</span>How I work</h3>
@@ -259,7 +259,7 @@ main{padding-top:20px}
 </div></section>
 
 <section id="edu"><h3 class="t" data-eyebrow="education"><span class="snum">08</span>Education</h3>
-<div class="edu rv"><time>2024 – 2028 (expected)</time><h4>B.Sc. Computer Science</h4><p>Faculty of Computers and Artificial Intelligence, Helwan University</p></div></section>
+<div class="edu rv"><time>2024 – 2028 (expected)</time><h4>B.Sc. Computer Science</h4><p>Faculty of Computers and Artificial Intelligence, Capital University (formerly Helwan University)</p></div></section>
 
 <section id="contact"><h3 class="t" data-eyebrow="get in touch"><span class="snum">09</span>Contact</h3>
 <p class="rv">I am happy to discuss DevOps, networking or internship opportunities.</p>
@@ -289,12 +289,12 @@ document.querySelectorAll('.row').forEach(r=>r.addEventListener('pointermove',e=
 const out=document.getElementById('out'),ti=document.getElementById('ti'),hist=[];let hi=0;
 const say=(t,c)=>{const d=document.createElement('div');if(c)d.className=c;d.textContent=t;out.appendChild(d);out.scrollTop=out.scrollHeight};
 const CMD={
-help:()=>['Commands:','  whoami       who I am','  skills       technical and professional skills','  experience   work history','  education    where I study','  focus        what I am learning','  languages    languages I speak','  contact      how to reach me','  clear        clear the screen'],
-whoami:()=>['Steven Adel Adly','Computer Science student at Helwan University, Cairo, Egypt.','Interested in DevOps and networking.'],
+help:()=>['Commands:','  whoami       who I am','  skills       technical and professional skills','  experience   work history','  education    where I study','  focus        what I focus on','  languages    languages I speak','  contact      how to reach me','  clear        clear the screen'],
+whoami:()=>['Steven Adel Adly','Computer Science student at Capital University, Cairo, Egypt.','Focused on DevOps and networking.'],
 skills:()=>['Technical:   Python, C++, JavaScript, HTML & CSS, SQL & databases,','             Data structures & algorithms, Git & GitHub, Troubleshooting','Professional: Problem solving, Clear communication, Teamwork,','             Time management, Fast learner, Working under pressure'],
 experience:()=>['Feb 2026 - Oct 2026  Sales & Customer Service Rep, Orange Egypt','Sep 2025 - Jan 2026  AI Data Labeling Agent, Mirco Engineering','Aug 2024 - Sep 2025  Telesales Closer, Smart Cubes','May 2023 - Aug 2023  Customer Support Agent, Heart Attack','May 2022 - Aug 2022  Sales Associate, Eyewear Store'],
-education:()=>['B.Sc. Computer Science, 2024 - 2028 (expected)','Faculty of Computers and Artificial Intelligence, Helwan University'],
-focus:()=>['Git & GitHub   in progress','Networking     interest','DevOps         interest'],
+education:()=>['B.Sc. Computer Science, 2024 - 2028 (expected)','Faculty of Computers and Artificial Intelligence, Capital University (formerly Helwan University)'],
+focus:()=>['Git & GitHub','Networking','DevOps'],
 languages:()=>['Arabic   native','English  B1+','Italian  A1'],
 contact:()=>['Email     stevvvenadel21@gmail.com','Phone     01227216637','LinkedIn  linkedin.com/in/steven-adel-46571b350','GitHub    github.com/stevenadel21']};
 function run(v){v=v.trim();if(!v)return;say('$ '+v,'c');hist.push(v);hi=hist.length;const k=v.toLowerCase();if(k==='clear'){out.textContent='';return}if(k==='ls')return CMD.help().forEach(l=>say(l));const f=CMD[k];if(f)f().forEach(l=>say(l));else say('command not found: '+v+'. Type help.')}
