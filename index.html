@@ -47,6 +47,12 @@ section p b{color:var(--ink);font-weight:600}
 .co{color:var(--ac);font-size:.95rem;font-weight:600;margin-bottom:10px}
 .row ul{margin:0;padding-left:18px}
 .row li{margin-bottom:5px}
+/* projects */
+.pj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px}
+.pj h4{margin:0 0 4px;color:var(--ink);font-size:1.3rem;font-weight:700}
+.pj p{margin:14px 0}
+.pj ul{margin:0 0 18px;padding-left:18px}
+.pj li{margin-bottom:5px}
 /* focus cards */
 .fa{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .fa>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
@@ -122,8 +128,18 @@ section{padding:72px 6vw}
 <div class="row rv"><time>May 2022 – Aug 2022</time><div><h4>Sales Associate</h4><div class="co">Eyewear Store</div><ul><li>Helped customers choose eyeglasses and sunglasses and explained products and offers.</li></ul></div></div>
 </div></section>
 
+<section id="projects">
+<div class="shead rv"><span class="snum">03</span><h3 class="t">Projects</h3></div>
+<div class="pj rv">
+<h4>Information Retrieval System</h4>
+<div class="co">University course project · Python, PySpark</div>
+<p>A search and ranking engine for text document collections. It builds a positional index with PySpark, computes TF-IDF weighted term vectors with L2 normalization, and ranks documents against a query by dot-product similarity.</p>
+<ul><li>Supports term, phrase and Boolean (AND / AND NOT) queries, with matches, positions and similarity rankings.</li><li>Works with any folder of text files, with no hard-coded dataset, file names or document count.</li><li>Includes a Streamlit web interface with dashboard, dataset import and four search modes.</li><li>Verified with an automated test suite of 86 tests.</li></ul>
+<div class="ch"><span>Python</span><span>PySpark</span><span>TF-IDF</span><span>Positional indexing</span><span>Streamlit</span></div>
+</div></section>
+
 <section id="focus">
-<div class="shead rv"><span class="snum">03</span><h3 class="t">Focus areas</h3></div>
+<div class="shead rv"><span class="snum">04</span><h3 class="t">Focus areas</h3></div>
 <div class="fa">
 <div class="rv"><h4>Git &amp; GitHub</h4><em>In progress</em><p>Building version-control skills for collaborative development.</p></div>
 <div class="rv"><h4>Networking</h4><em>Interest</em><p>Understanding how devices and services connect and communicate.</p></div>
@@ -131,7 +147,7 @@ section{padding:72px 6vw}
 </div></section>
 
 <section id="skills">
-<div class="shead rv"><span class="snum">04</span><h3 class="t">Skills</h3></div>
+<div class="shead rv"><span class="snum">05</span><h3 class="t">Skills</h3></div>
 <div class="sk">
 <div class="rv"><h4>Technical</h4><div class="ch"><span>Python</span><span>C++</span><span>JavaScript</span><span>HTML &amp; CSS</span><span>SQL &amp; databases</span><span>Data structures &amp; algorithms</span><span>Git &amp; GitHub</span><span>Troubleshooting &amp; technical support</span></div></div>
 <div class="rv"><h4>Professional</h4><div class="ch"><span>Problem solving</span><span>Clear communication</span><span>Teamwork &amp; collaboration</span><span>Time management</span><span>Fast learner</span><span>Working under pressure</span></div></div>
@@ -142,11 +158,11 @@ section{padding:72px 6vw}
 </div></section>
 
 <section id="edu">
-<div class="shead rv"><span class="snum">05</span><h3 class="t">Education</h3></div>
+<div class="shead rv"><span class="snum">06</span><h3 class="t">Education</h3></div>
 <div class="edu rv"><time>2024 – 2028 (expected)</time><h4>B.Sc. Computer Science</h4><p>Faculty of Computers and Artificial Intelligence, Helwan University</p></div></section>
 
 <section id="contact">
-<div class="shead rv"><span class="snum">06</span><h3 class="t">Contact</h3></div>
+<div class="shead rv"><span class="snum">07</span><h3 class="t">Contact</h3></div>
 <p class="rv">I am happy to discuss DevOps, networking or internship opportunities.</p>
 <a class="big rv" href="mailto:stevvvenadel21@gmail.com">stevvvenadel21@gmail.com</a>
 <p class="rv" style="margin-top:18px"><a href="https://github.com/stevenadel21" target="_blank" rel="noopener" style="color:var(--ac)">github.com/stevenadel21</a></p>
