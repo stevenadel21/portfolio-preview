@@ -48,6 +48,7 @@ section p b{color:var(--ink);font-weight:600}
 .row ul{margin:0;padding-left:18px}
 .row li{margin-bottom:5px}
 /* projects */
+.pjs{display:flex;flex-direction:column;gap:18px}
 .pj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:30px}
 .pj h4{margin:0 0 4px;color:var(--ink);font-size:1.3rem;font-weight:700}
 .pj p{margin:14px 0}
@@ -130,12 +131,28 @@ section{padding:72px 6vw}
 
 <section id="projects">
 <div class="shead rv"><span class="snum">03</span><h3 class="t">Projects</h3></div>
+<div class="pjs">
+<div class="pj rv">
+<h4>Real-Time Water Pipeline Leak Detection</h4>
+<div class="co">University course project · Python, Kafka, NiFi, Spark Streaming</div>
+<p>A real-time streaming pipeline that detects leaks and bursts in municipal water pipelines. Sensor readings flow from a Python producer through Apache Kafka, are validated and cleaned in an Apache NiFi ETL flow, processed by Spark Streaming on sliding one-minute windows, and stored in PostgreSQL.</p>
+<ul><li>Detects leaks from inflow/outflow loss percentage and pressure drops, flagging combined cases as bursts; classifies reservoir levels as warning or critical, with peak-hour marking.</li><li>The NiFi flow rejects invalid readings (negative flow, zero pressure, out-of-range levels) before analysis.</li><li>Fully containerized with Docker Compose: Kafka, NiFi, Spark and PostgreSQL.</li></ul>
+<div class="ch"><span>Python</span><span>Apache Kafka</span><span>Apache NiFi</span><span>Spark Streaming</span><span>PostgreSQL</span><span>Docker Compose</span></div>
+</div>
 <div class="pj rv">
 <h4>Information Retrieval System</h4>
 <div class="co">University course project · Python, PySpark</div>
 <p>A search and ranking engine for text document collections. It builds a positional index with PySpark, computes TF-IDF weighted term vectors with L2 normalization, and ranks documents against a query by dot-product similarity.</p>
 <ul><li>Supports term, phrase and Boolean (AND / AND NOT) queries, with matches, positions and similarity rankings.</li><li>Works with any folder of text files, with no hard-coded dataset, file names or document count.</li><li>Includes a Streamlit web interface with dashboard, dataset import and four search modes.</li><li>Verified with an automated test suite of 86 tests.</li></ul>
 <div class="ch"><span>Python</span><span>PySpark</span><span>TF-IDF</span><span>Positional indexing</span><span>Streamlit</span></div>
+</div>
+<div class="pj rv">
+<h4>Restaurant Orders Database</h4>
+<div class="co">University course project · Oracle Database, PL/SQL</div>
+<p>An Oracle database project covering both database administration and application development on a pluggable database (FREEPDB1).</p>
+<ul><li>User, role and privilege administration: custom roles, system and object privileges with ADMIN and GRANT options, verified through data dictionary views.</li><li>Schema for restaurant orders: tables with primary key, foreign key, NOT NULL, UNIQUE and CHECK constraints, sequences for automatic IDs, summary and detail views, and an audit-log trigger.</li><li>PL/SQL functions and a stored procedure for placing orders with error handling, plus row-locking and deadlock scenarios demonstrated across concurrent sessions.</li></ul>
+<div class="ch"><span>Oracle Database</span><span>PL/SQL</span><span>SQL</span><span>Triggers</span><span>Data dictionary</span></div>
+</div>
 </div></section>
 
 <section id="focus">
