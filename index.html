@@ -181,6 +181,21 @@ nav{display:none}
 main{padding-top:20px}
 }
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}.lg i::after{width:var(--w)}h1 span{opacity:1;transform:none}}
+/* Projects */
+.pcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:30px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);transition:border-color .3s,transform .35s cubic-bezier(.2,.9,.2,1)}
+.pcard:hover{border-color:var(--ac);transform:translateY(-6px)}
+.pcard .shot{display:block;width:100%;align-self:center;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--term);line-height:0}
+.pcard .shot img{display:block;width:100%;height:auto}
+.pcard h4{margin:0;color:var(--ink);font-size:1.4rem;font-weight:600;line-height:1.35;transition:color .3s}
+.pcard:hover h4{color:var(--ac)}
+.pcard .co{color:var(--ac);font-size:.95rem;margin:2px 0 10px}
+.pcard ul{margin:0;padding:0;list-style:none}
+.pcard li{position:relative;padding-left:20px;margin-bottom:8px;font-size:1.02rem}
+.pcard li::before{content:"";position:absolute;left:0;top:.72em;width:8px;height:1px;background:var(--ac)}
+.pcard .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pcard .btn{padding:11px 18px;font-size:1rem;border-radius:12px}
+.pcard .btn:hover{transform:none}
+@media(max-width:900px){.pcard{grid-template-columns:1fr;padding:16px;gap:18px}}
 </style><style>.mq{overflow:hidden;border-block:1px solid rgba(245,166,35,.25);padding:14px 0;margin:8px 0;white-space:nowrap;font-family:ui-monospace,Menlo,monospace}.mq div{display:inline-block;animation:mqs 22s linear infinite}.mq span{font-size:clamp(34px,9vw,64px);font-weight:800;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.5px #f5a623;margin-right:.5em}.mq i{font-style:normal;color:#f5a623;margin-right:.5em;font-size:clamp(28px,7vw,48px)}@keyframes mqs{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.mq div{animation:none}}</style><style>.ab{display:block}aside{padding-top:50px}.av-side{width:104px;height:104px;font-size:1.6rem;margin-bottom:16px}@media(max-width:900px){aside{padding-top:96px}.av-side{width:96px;height:96px;font-size:1.5rem;margin-bottom:18px}}</style><style>.idrow{display:flex;align-items:center;gap:20px;margin-bottom:18px}.idrow .av-side{margin-bottom:0;flex:none}.idrow h1{font-size:clamp(1.7rem,2.8vw,2.5rem)}@media(max-width:900px){.idrow{gap:14px}.idrow h1{font-size:clamp(1.4rem,6.5vw,2rem)}}</style></head><body>
 <div id="cv" aria-hidden="true"><span>Steven Adel</span></div>
 <div id="pg"></div>
@@ -208,7 +223,7 @@ main{padding-top:20px}
 </div>
 </header><div class="mq" aria-hidden="true"><div><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i><span>NETWORKING</span><i>//</i><span>DEVOPS</span><i>//</i><span>AI</span><i>//</i></div></div>
 <nav aria-label="Sections"><ul>
-<li><a href="#about">About</a></li><li><a href="#exp">Experience</a></li><li><a href="#focus">Focus</a></li><li><a href="#term">Ask me</a></li><li><a href="#skills">Skills</a></li><li><a href="#edu">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<li><a href="#about">About</a></li><li><a href="#exp">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#focus">Focus</a></li><li><a href="#term">Ask me</a></li><li><a href="#skills">Skills</a></li><li><a href="#edu">Education</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </aside>
 
 <main>
@@ -228,11 +243,46 @@ main{padding-top:20px}
 
 <section id="exp"><h3 class="t sh">Experience</h3>
 <div class="rows">
+<div class="row rv"><time>Oct 2026 – Present</time><div><h4>Data Validation</h4><div class="co">inDrive &middot; Africa</div><ul><li>Review driver applications from 17 African countries and approve or reject them against the requirements for each country.</li><li>Check identity documents, driving licences and vehicle details, such as the applicant's age and the oldest accepted car model year, against the rules for that country.</li><li>Work in English in a review team, keeping decisions consistent and clearing a queue of applications every shift.</li></ul></div></div>
 <div class="row rv"><time>Feb 2026 – Oct 2026</time><div><h4>Sales &amp; Customer Service Representative</h4><div class="co">Orange Egypt (Branch)</div><ul><li>Advised customers on mobile, internet and telecom services and solved their issues face to face.</li><li>Handled subscriptions, plan changes and requests accurately in a high-volume branch.</li><li>Explained technical offers in simple terms while keeping customers satisfied under pressure.</li></ul></div></div>
 <div class="row rv"><time>Sep 2025 – Jan 2026</time><div><h4>AI Data Labeling Agent</h4><div class="co">Mirco Engineering</div><ul><li>Labeled and identified objects around vehicles to train perception models for self-driving cars.</li><li>Followed strict annotation guidelines and quality checks to keep data accurate and consistent.</li><li>Worked with engineers to improve system accuracy and reliability.</li></ul></div></div>
 <div class="row rv"><time>Aug 2024 – Sep 2025</time><div><h4>Telesales Closer</h4><div class="co">Smart Cubes</div><ul><li>Sold IPTV subscriptions to customers in the US and Canada by phone, in English.</li><li>Met targets through clear product explanation, objection handling and follow-up.</li></ul></div></div>
 <div class="row rv"><time>May 2023 – Aug 2023</time><div><h4>Customer Support Agent</h4><div class="co">Heart Attack</div><ul><li>Answered customer inquiries and delivered professional support that kept communication smooth.</li></ul></div></div>
 <div class="row rv"><time>May 2022 – Aug 2022</time><div><h4>Sales Associate</h4><div class="co">Eyewear Store</div><ul><li>Helped customers choose eyeglasses and sunglasses and explained products and offers.</li></ul></div></div>
+</div></section>
+
+<section id="projects"><h3 class="t">Projects</h3>
+<div class="pcard rv">
+  <div class="shot">
+    <img src="projects/water-leak-card.png" alt="Pipeline diagram: a Python producer reads five CSV cycles and sends JSON readings to the Kafka topic water_raw, NiFi drops invalid readings, Spark Streaming flags leaks, PostgreSQL stores the results" loading="lazy">
+  </div>
+  <div class="pbody">
+    <h4>Real-Time Water Pipeline Leak Detection</h4>
+    <div class="co">University Big Data course project &middot; Kafka, NiFi, Spark Streaming, PostgreSQL</div>
+    <ul>
+      <li>Streaming pipeline for a municipal water network: nine sensor readings per cycle from five CSV files, one cycle every two seconds, so a leak is caught while it is happening instead of the next day.</li>
+      <li>NiFi takes the water_raw topic as ETL, drops invalid readings and routes the clean stream to Spark Streaming, which flags leaks and bursts on sliding windows and tracks reservoir levels before the results land in PostgreSQL.</li>
+      <li>My part is the producer (<code>producer_files.py</code>): it reads each CSV cycle, builds the seven-field JSON message and confirms every send to Kafka before moving on.</li>
+    </ul>
+  </div>
+</div>
+<div class="pcard rv">
+  <a class="shot" href="https://github.com/stevenadel21/clinic-no-show-analytics" target="_blank" rel="noopener">
+    <img src="projects/clinic-noshow-card.png" alt="Clinic no-show dashboard: KPI cards, no-show rate by specialty and branch, and a table of the highest-risk appointments" loading="lazy">
+  </a>
+  <div class="pbody">
+    <h4>Clinic Appointment No-Show Analytics</h4>
+    <div class="co">University BI course project &middot; simulated clinic data</div>
+    <ul>
+      <li>Simulated clinic network, 12,000 appointments: a 32.8% no-show rate and EGP 1.49M of billed fees lost to empty slots.</li>
+      <li>Built the full pipeline: an SSIS package that cleans three messy source files (CSV, Excel and tab-delimited text), a SQL Server star schema with one fact table and three dimensions, a Power BI report with DAX measures, and a scikit-learn classifier scoring each appointment.</li>
+      <li>The repo also ships the cleaned data and a Streamlit app you can filter by branch, specialty and booking lead time.</li>
+    </ul>
+    <div class="links">
+      <a class="btn main" href="https://clinic-no-show-analytics.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+      <a class="btn" href="https://github.com/stevenadel21/clinic-no-show-analytics" target="_blank" rel="noopener">Code</a>
+    </div>
+  </div>
 </div></section>
 
 <section id="focus"><h3 class="t">Focus areas</h3>
@@ -295,12 +345,12 @@ const CMD={
 help:()=>['Commands:','  whoami       who I am','  skills       technical and professional skills','  experience   work history','  education    where I study','  focus        what I focus on','  languages    languages I speak','  contact      how to reach me','  clear        clear the screen'],
 whoami:()=>['Steven Adel Adly','Computer Science student at Capital University, Cairo, Egypt.','Focused on DevOps and networking.'],
 skills:()=>['Technical:   Python, C++, JavaScript, HTML & CSS, SQL & databases,','             Data structures & algorithms, Git & GitHub, Troubleshooting','Professional: Problem solving, Clear communication, Teamwork,','             Time management, Fast learner, Working under pressure'],
-experience:()=>['Feb 2026 - Oct 2026  Sales & Customer Service Rep, Orange Egypt','Sep 2025 - Jan 2026  AI Data Labeling Agent, Mirco Engineering','Aug 2024 - Sep 2025  Telesales Closer, Smart Cubes','May 2023 - Aug 2023  Customer Support Agent, Heart Attack','May 2022 - Aug 2022  Sales Associate, Eyewear Store'],
+experience:()=>['Oct 2026 - Present   Data Validation, inDrive (Africa)','Feb 2026 - Oct 2026  Sales & Customer Service Rep, Orange Egypt','Sep 2025 - Jan 2026  AI Data Labeling Agent, Mirco Engineering','Aug 2024 - Sep 2025  Telesales Closer, Smart Cubes','May 2023 - Aug 2023  Customer Support Agent, Heart Attack','May 2022 - Aug 2022  Sales Associate, Eyewear Store'],
 education:()=>['B.Sc. Computer Science, 2024 - 2028 (expected)','Faculty of Computers and Artificial Intelligence, Capital University (formerly Helwan University)'],
 focus:()=>['Networking','DevOps','AI'],
 languages:()=>['Arabic   native','English  B1+','Italian  A1'],
 contact:()=>['Email     stevvvenadel21@gmail.com','Phone     01227216637','LinkedIn  linkedin.com/in/steven-adel-46571b350','GitHub    github.com/stevenadel21']};
-const MAP=[[/^(hi|hello|hey|salam)/,()=>['Hello. Ask me about my skills, experience or education, or type help.']],[/\bcv\b|resume/,()=>['Please use the Download CV button on this page.']],[/skill|python|c\+\+|sql|git|javascript|code|program/,'skills'],[/experience|work|job|career|orange|sales/,'experience'],[/educat|study|universit|helwan|degree|college/,'education'],[/focus|learn|devops|network/,'focus'],[/language|english|arabic|italian|speak/,'languages'],[/contact|email|mail|phone|call|whatsapp|linkedin|github|reach|hire/,'contact'],[/who|about|name|steven/,'whoami']];
+const MAP=[[/^(hi|hello|hey|salam)/,()=>['Hello. Ask me about my skills, experience or education, or type help.']],[/\bcv\b|resume/,()=>['Please use the Download CV button on this page.']],[/skill|python|c\+\+|sql|git|javascript|code|program/,'skills'],[/experience|work|job|career|indrive|validation|orange|sales/,'experience'],[/educat|study|universit|helwan|degree|college/,'education'],[/focus|learn|devops|network/,'focus'],[/language|english|arabic|italian|speak/,'languages'],[/contact|email|mail|phone|call|whatsapp|linkedin|github|reach|hire/,'contact'],[/who|about|name|steven/,'whoami']];
 function ans(k){if(CMD[k])return CMD[k];for(const [r,c] of MAP)if(r.test(k))return typeof c==='string'?CMD[c]:c;return null}
 function run(v){v=v.trim();if(!v)return;say('$ '+v,'c');hist.push(v);hi=hist.length;const k=v.toLowerCase();if(k==='clear'){out.textContent='';return}if(k==='ls')return CMD.help().forEach(l=>say(l));const f=ans(k);if(f)f().forEach(l=>say(l));else say('I do not have an answer for that yet. Try: skills, experience, education, contact or help.')}
 ti.addEventListener('keydown',e=>{if(e.key==='Enter'){run(ti.value);ti.value=''}else if(e.key==='ArrowUp'&&hist.length){hi=Math.max(0,hi-1);ti.value=hist[hi];e.preventDefault()}else if(e.key==='ArrowDown'){hi=Math.min(hist.length,hi+1);ti.value=hist[hi]||''}});
